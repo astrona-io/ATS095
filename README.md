@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://astrona.io/courses/fluxcd">
+    <img src="https://astrona.io/courses/fluxcd/domains/ATS095.svg" alt="ATS095: Source Controller & Repository Management, part of the FluxCD course on Astrona" width="100%">
+  </a>
+</p>
+
 # ATS095 — Source Controller & Repository Management (FluxCD)
 
 Course material for the **Source Controller & Repository Management** domain
